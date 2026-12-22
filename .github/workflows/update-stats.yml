@@ -21,6 +21,7 @@ jobs:
           options: username=devxdh&show_icons=true&show=prs_merged,reviews&include_all_commits=true&theme=transparent&hide_border=true
           path: profile/stats.svg
           token: ${{ secrets.GITHUB_TOKEN }}
+          fail_on_error: true
 
       - name: Generate top languages card
         uses: stats-organization/github-readme-stats-action@v2
@@ -29,14 +30,7 @@ jobs:
           options: username=devxdh&layout=compact&langs_count=6&theme=transparent&hide_border=true
           path: profile/top-langs.svg
           token: ${{ secrets.GITHUB_TOKEN }}
-
-      - name: Generate AsyncAPI contributions card
-        uses: stats-organization/github-readme-stats-action@v2
-        with:
-          card: stats
-          options: username=devxdh&owner=asyncapi&show_icons=true&show=prs_merged,reviews&theme=transparent&hide_border=true
-          path: profile/asyncapi-stats.svg
-          token: ${{ secrets.GITHUB_TOKEN }}
+          fail_on_error: true
 
       - name: Commit generated SVGs
         run: |

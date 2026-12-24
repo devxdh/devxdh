@@ -16,7 +16,7 @@
 ![](https://streak-stats.demolab.com/?user=devxdh&theme=dark&hide_border=false)<br/>
 ![](https://github-readme-stats.shion.dev/api/top-langs/?username=devxdh&theme=dark&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
 
-![](https://github-stats-extended.vercel.app/api?username=devxdh&theme=dark&hide_border=false&include_all_commits=false&count_private=false)
-![](https://github-stats-extended.vercel.app/api/top-langs/username=devxdh&theme=dark&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
+![](https://github-stats-extended.vercel.app/api?username=devxdh&theme=dark&hide_border=false&include_all_commits=false&count_private=false)<br/>
+![](https://github-stats-extended.vercel.app/api/top-langs/username=devxdh&theme=dark&hide_border=false&include_all_commits=false&count_private=false&layout=compact)<br/>
 
 ---

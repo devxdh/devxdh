@@ -1,6 +1,6 @@
 # 💫 About Me:
 
-🔭 I’m currently developing `tokrim` (a token saving and context preserving CLI proxy).<br>🤝 I’m an Open Source Contributor at AsyncAPI under Linux Foundation. Focusing primarily on `generator`.<br>🌱 I'm currently learning Systems engineering with Rust. <br>✍️ I love writing about things I learn. For me writing is a process of learning itself. I try to express the essence of my understanding in my articles.
+🔭 I’m currently developing `tokrim` and `memflush`.<br>🤝 I’m an Open Source Contributor at AsyncAPI under Linux Foundation. Focusing primarily on `generator`.<br>🌱 I'm currently learning Systems engineering with Rust. <br>✍️ I love writing about things I learn. For me writing is a process of learning itself. I try to express the essence of my understanding in my articles.
 
 ## 🌐 Socials:
 
